@@ -3,7 +3,7 @@ name: ForestEngine
 operator: F.O.R.E.S.T. L.L.C (Forest)
 website: https://forest.info
 documentation: https://forestengine.net/
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: ForestEngine
   identity: Forest
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # ForestEngine
@@ -89,6 +89,6 @@ address-keyed records yet". Personal data requests go through the Forest contact
 
 ## Sources
 
-- https://forestengine.net/ (checked 2026-11-19)
-- https://forest.info/ and https://forest.info/about (checked 2026-11-19)
+- https://forestengine.net/ (checked 2026-12-07)
+- https://forest.info/ and https://forest.info/about (checked 2026-12-07)
 - RIPE RDAP (`https://rdap.org/ip/`), the `151.245.151.0/24` record (checked 2026-11-19)

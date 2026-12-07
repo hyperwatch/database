@@ -3,7 +3,7 @@ name: AntiCloneBot
 operator: AntiClone
 website: https://anticlone.de
 documentation: https://anticlone.de/bot
-category: other
+category: security
 robots_txt_token: AntiCloneBot
 respects_robots_txt: yes
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: AntiCloneBot
   identity: AntiClone
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # AntiCloneBot
@@ -94,5 +94,5 @@ hostnames.
 
 ## Sources
 
-- https://anticlone.de/bot (checked 2026-11-19)
+- https://anticlone.de/bot (checked 2026-12-07)
 - https://anticlone.de/.well-known/http-message-signatures-directory (checked 2026-11-19)

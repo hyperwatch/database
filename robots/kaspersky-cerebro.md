@@ -3,7 +3,7 @@ name: Kaspersky CEREBRO
 operator: Kaspersky
 website: https://www.kaspersky.com
 documentation: https://eugene.kaspersky.com/2016/10/04/features-youd-normally-never-hear-about-2017-reboot/
-category: other
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Kaspersky
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # Kaspersky CEREBRO
@@ -74,7 +74,7 @@ Nothing else documented.
 
 ## Sources
 
-- https://eugene.kaspersky.com/2016/10/04/features-youd-normally-never-hear-about-2017-reboot/ (checked 2026-11-19)
+- https://eugene.kaspersky.com/2016/10/04/features-youd-normally-never-hear-about-2017-reboot/ (checked 2026-12-07)
 - https://www.kaspersky.com/web-filter (checked 2026-11-19)
 - https://rdap.org/ip/77.74.176.0 (RIPE registration of Kaspersky Lab Switzerland GmbH, checked 2026-11-19)
 - Reverse and forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

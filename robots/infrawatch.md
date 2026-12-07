@@ -3,7 +3,7 @@ name: Infrawatch
 operator: Infrawatch Limited
 website: https://infrawatch.com
 documentation: https://infrawat.ch/
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Infrawatch
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # Infrawatch
@@ -81,7 +81,7 @@ people who find the scanner in their logs.
 
 ## Sources
 
-- https://infrawat.ch/ (checked 2026-11-19)
-- https://infrawatch.com/ (checked 2026-11-19)
+- https://infrawat.ch/ (checked 2026-12-07)
+- https://infrawatch.com/ (checked 2026-12-07)
 - RIPE RDAP (`https://rdap.db.ripe.net/`), records of the `INFRAWATCH` ranges and of `ORG-IL948-RIPE` (checked 2026-11-19)
 - Reverse and forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

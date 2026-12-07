@@ -3,7 +3,7 @@ name: CriminalIP
 operator: AI SPERA (Criminal IP)
 website: https://www.criminalip.io
 documentation: https://security.criminalip.io/
-category: other
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: CriminalIP
   identity: null
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # CriminalIP
@@ -87,7 +87,7 @@ Nothing else documented.
 
 ## Sources
 
-- https://security.criminalip.io/ (redirect from https://security.criminalip.com/, checked 2026-11-19)
+- https://security.criminalip.io/ (redirect from https://security.criminalip.com/, checked 2026-12-07)
 - https://www.criminalip.io/ (checked 2026-11-19)
 - RIPE RDAP (`https://rdap.db.ripe.net/`), the `AISPERA` range and `ORG-AS965-RIPE` (checked 2026-11-19)
 - Forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

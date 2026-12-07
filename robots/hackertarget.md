@@ -3,7 +3,7 @@ name: HackerTarget
 operator: Hacker Target Pty Ltd
 website: https://hackertarget.com
 documentation: http://survey07.hackertarget.io/
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: HackerTarget
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # HackerTarget
@@ -77,6 +77,6 @@ The same page is served by each survey host; on 2026-11-19 the copy on `survey07
 
 ## Sources
 
-- http://survey07.hackertarget.io/ (checked 2026-11-19)
+- http://survey07.hackertarget.io/ (checked 2026-12-07)
 - http://survey05.hackertarget.io/ (redirect from http://hackertarget.io/, checked 2026-11-19)
 - Reverse and forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

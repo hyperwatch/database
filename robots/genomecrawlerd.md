@@ -3,7 +3,7 @@ name: GenomeCrawlerd
 operator: Nokia (Deepfield)
 website: https://www.nokia.com/ip-networks/deepfield/genome/
 documentation: https://www.nokia.com/genomecrawler/
-category: other
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: GenomeCrawlerd
   identity: Deepfield
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # GenomeCrawlerd
@@ -97,8 +97,8 @@ On 2026-11-19, `https://deepfield.net/` redirected to Nokia's Deepfield product 
 
 ## Sources
 
-- https://www.nokia.com/genomecrawler/ (checked 2026-11-19)
-- https://genome.deepfield.net/crawlers.txt (checked 2026-11-19)
+- https://www.nokia.com/genomecrawler/ (checked 2026-12-07)
+- https://genome.deepfield.net/crawlers.txt (checked 2026-12-07)
 - https://www.nokia.com/ip-networks/deepfield/genome/ (redirect from https://www.nokia.com/networks/technologies/deepfield-genome/, checked 2026-11-19)
 - https://knownagents.com/agents/genomecrawlerd (checked 2026-11-19)
 - https://rdap.org/ip/2620:ce:e001::1 (ARIN registration, checked 2026-11-19)

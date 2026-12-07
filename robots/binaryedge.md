@@ -3,7 +3,7 @@ name: BinaryEdge
 operator: Coalition, Inc.
 website: https://www.coalitioninc.com
 documentation: https://help.coalitioninc.com/hc/en-us/articles/48928737389979-What-the-BinaryEdge-scanner-does-and-why-Coalition-may-scan-your-internet-facing-systems
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: BinaryEdge
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # BinaryEdge
@@ -104,7 +104,7 @@ Control.
 ## Sources
 
 - https://help.coalitioninc.com/hc/en-us/articles/48928737389979-What-the-BinaryEdge-scanner-does-and-why-Coalition-may-scan-your-internet-facing-systems (redirect from https://docs.binaryedge.io/, checked 2026-11-19: 404)
-- https://web.archive.org/web/20260928183133/https://help.coalitioninc.com/hc/en-us/articles/48928737389979-What-the-BinaryEdge-scanner-does-and-why-Coalition-may-scan-your-internet-facing-systems (checked 2026-11-19)
+- https://web.archive.org/web/20260928183133/https://help.coalitioninc.com/hc/en-us/articles/48928737389979-What-the-BinaryEdge-scanner-does-and-why-Coalition-may-scan-your-internet-facing-systems (checked 2026-12-07)
 - https://help.coalitioninc.com/hc/en-us/articles/34383910057371-BinaryEdge-Transition-FAQ (redirect from https://www.binaryedge.io/, checked 2026-11-19: 404)
 - https://web.archive.org/web/20261007045831/https://help.coalitioninc.com/hc/en-us/articles/34383910057371-BinaryEdge-Transition-FAQ (checked 2026-11-19)
 - https://web.archive.org/web/20260109070050/https://docs.binaryedge.io/SEv2/blocking/ (checked 2026-11-19)

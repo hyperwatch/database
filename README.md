@@ -29,7 +29,7 @@ for adding or updating robots.
 | [AmberAI-SourceReader](robots/amberai-sourcereader.md) | Unknown | unknown | none | - |
 | [Amzn-SearchBot](robots/amzn-searchbot.md) | Amazon | ai-search | ip-list | Amazon SearchBot |
 | [Amzn-User](robots/amzn-user.md) | Amazon | ai-assistant | ip-list | Amazon User |
-| [AntiCloneBot](robots/anticlonebot.md) | AntiClone | other | web-bot-auth | AntiClone |
+| [AntiCloneBot](robots/anticlonebot.md) | AntiClone | security | web-bot-auth | AntiClone |
 | [Applebot](robots/applebot.md) | Apple | search-engine | both | Applebot |
 | [Aranet-SearchBot](robots/aranet-searchbot.md) | Unknown | unknown | none | Aranet |
 | [archive.org_bot](robots/archive.org_bot.md) | Internet Archive | archive | none | Archive.org |
@@ -39,7 +39,7 @@ for adding or updating robots.
 | [Baiduspider](robots/baiduspider.md) | Baidu | search-engine | reverse-dns | Baidu |
 | [Barkrowler](robots/barkrowler.md) | Babbar.tech | seo | both | Babbar |
 | [BelleaireCrawler](robots/belleairecrawler.md) | Unknown | unknown | none | - |
-| [BinaryEdge](robots/binaryedge.md) | Coalition, Inc. | research | both | BinaryEdge |
+| [BinaryEdge](robots/binaryedge.md) | Coalition, Inc. | security | both | BinaryEdge |
 | [bingbot](robots/bingbot.md) | Microsoft | search-engine | both | Bing |
 | [BitMoversBot](robots/bitmoversbot.md) | Byte Dev Limited | research | none | - |
 | [bl.uk_lddc_bot](robots/bl.uk_lddc_bot.md) | British Library (UK legal deposit libraries) | archive | none | British Library |
@@ -50,7 +50,7 @@ for adding or updating robots.
 | [Buck](robots/buck.md) | Hypefactors | marketing | none | - |
 | [Bytespider](robots/bytespider.md) | ByteDance | unknown | none | Bytespider |
 | [CCBot](robots/ccbot.md) | Common Crawl Foundation | archive | both | Common Crawl |
-| [CensysInspect](robots/censysinspect.md) | Censys, Inc. | research | ip-list | Censys |
+| [CensysInspect](robots/censysinspect.md) | Censys, Inc. | security | ip-list | Censys |
 | [ChatGPT Agent](robots/chatgpt-agent.md) | OpenAI | ai-assistant | web-bot-auth | ChatGPT Agent |
 | [ChatGPT-User](robots/chatgpt-user.md) | OpenAI | ai-assistant | ip-list | ChatGPT |
 | [ClatterLabsSearchBot](robots/clatterlabssearchbot.md) | Unknown | unknown | none | - |
@@ -60,7 +60,7 @@ for adding or updating robots.
 | [Cliqzbot](robots/cliqzbot.md) | Cliqz GmbH (shut down in 2020) | search-engine | none | Cliqz |
 | [ClueWeb-Crawler](robots/clueweb-crawler.md) | Carnegie Mellon University (Language Technologies Institute) | research | none | CMU |
 | [coccocbot](robots/coccocbot.md) | Cốc Cốc Company Limited | search-engine | reverse-dns | Coc Coc |
-| [CriminalIP](robots/criminalip.md) | AI SPERA (Criminal IP) | other | none | - |
+| [CriminalIP](robots/criminalip.md) | AI SPERA (Criminal IP) | security | none | - |
 | [DataForSeoBot](robots/dataforseobot.md) | DataForSEO | seo | both | DataForSeo |
 | [Dataprovider.com](robots/dataprovider.com.md) | Dataprovider.com | marketing | reverse-dns | Dataprovider.com |
 | [Daum](robots/daum.md) | Kakao (Daum) | search-engine | ip-list | Daum |
@@ -78,9 +78,9 @@ for adding or updating robots.
 | [ExaUser](robots/exauser.md) | Exa | ai-assistant | web-bot-auth | Exa |
 | [facebookexternalhit](robots/facebookexternalhit.md) | Meta | social-preview | ip-list | Facebook |
 | [FlipboardProxy](robots/flipboardproxy.md) | Flipboard | social-preview | none | Flipboard |
-| [ForestEngine](robots/forestengine.md) | F.O.R.E.S.T. L.L.C (Forest) | research | ip-list | Forest |
+| [ForestEngine](robots/forestengine.md) | F.O.R.E.S.T. L.L.C (Forest) | security | ip-list | Forest |
 | [fyndbot](robots/fyndbot.md) | Fynd | search-engine | none | - |
-| [GenomeCrawlerd](robots/genomecrawlerd.md) | Nokia (Deepfield) | other | ip-list | Deepfield |
+| [GenomeCrawlerd](robots/genomecrawlerd.md) | Nokia (Deepfield) | security | ip-list | Deepfield |
 | [github-camo](robots/github-camo.md) | GitHub | user-triggered | none | GitHub Camo |
 | [Google Favicon](robots/google-favicon.md) | Google | other | none | Google Proxy |
 | [Google-Agent](robots/google-agent.md) | Google | ai-assistant | ip-list | Google Agent |
@@ -89,7 +89,7 @@ for adding or updating robots.
 | [GoogleImageProxy](robots/googleimageproxy.md) | Google | user-triggered | none | Google Proxy |
 | [GooglePlusBot](robots/googleplusbot.md) | Google | social-preview | none | Google Proxy |
 | [GPTBot](robots/gptbot.md) | OpenAI | ai-training | ip-list | OpenAI GPTBot |
-| [HackerTarget](robots/hackertarget.md) | Hacker Target Pty Ltd | research | reverse-dns | HackerTarget |
+| [HackerTarget](robots/hackertarget.md) | Hacker Target Pty Ltd | security | reverse-dns | HackerTarget |
 | [HaloBot](robots/halobot.md) | HaloScan | seo | ip-list | HaloScan |
 | [HappyApps-WebCheck](robots/happyapps-webcheck.md) | Happy Apps, LLC | monitoring | none | Happy Apps |
 | [heritrix (Image-Meta)](robots/image-meta.md) | Erie Data Systems, LLC | search-engine | none | - |
@@ -103,13 +103,13 @@ for adding or updating robots.
 | [Iframely](robots/iframely.md) | Itteco Software Corp. (Iframely) | social-preview | both | Iframely |
 | [image-crawler](robots/image-crawler.md) | Unknown | unknown | none | - |
 | [InfoTigerBot](robots/infotigerbot.md) | Infotiger UG (haftungsbeschränkt) | search-engine | reverse-dns | InfoTiger |
-| [Infrawatch](robots/infrawatch.md) | Infrawatch Limited | research | none | Infrawatch |
-| [internet-census.org](robots/internet-census.org.md) | Internet Census Group (led by BitSight Technologies, Inc.) | research | reverse-dns | Internet Census |
+| [Infrawatch](robots/infrawatch.md) | Infrawatch Limited | security | none | Infrawatch |
+| [internet-census.org](robots/internet-census.org.md) | Internet Census Group (led by BitSight Technologies, Inc.) | security | reverse-dns | Internet Census |
 | [IsonSearchBot](robots/isonsearchbot.md) | IsonAI (PT Epithre Teknologi Indonesia) | ai-search | ip-list | Ison |
 | [JerryOSINT](robots/jerryosint.md) | unknown | research | none | - |
 | [KakaoBot](robots/kakaobot.md) | Kakao | search-engine | ip-list | Kakao |
 | [KamataBot](robots/kamatabot.md) | Kamata | marketing | web-bot-auth | Kamata |
-| [Kaspersky CEREBRO](robots/kaspersky-cerebro.md) | Kaspersky | other | none | Kaspersky |
+| [Kaspersky CEREBRO](robots/kaspersky-cerebro.md) | Kaspersky | security | none | Kaspersky |
 | [Keenable-User](robots/keenable-user.md) | Keenable.ai, Inc. | ai-assistant | ip-list | Keenable |
 | [KeenableBot](robots/keenablebot.md) | Keenable.ai, Inc. | ai-search | ip-list | Keenable |
 | [Linespider](robots/linespider.md) | LINE | search-engine | none | Line |
@@ -162,14 +162,14 @@ for adding or updating robots.
 | [Shap-User](robots/shap-user.md) | Parallel Web Systems | ai-assistant | web-bot-auth | Parallel |
 | [ShapBot](robots/shapbot.md) | Parallel Web Systems | ai-search | ip-list | Parallel |
 | [Shields.io](robots/shields.io.md) | Shields.io (open-source project) | user-triggered | none | Shields.io |
-| [Shodan](robots/shodan.md) | Shodan | research | none | Shodan |
+| [Shodan](robots/shodan.md) | Shodan | security | none | Shodan |
 | [Sirportly t.co expander](robots/sirportly.md) | Krystal Hosting Ltd (Sirportly) | other | none | Sirportly |
 | [SiteAuditBot](robots/siteauditbot.md) | Semrush | seo | both | Semrush |
 | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md) | Slack | social-preview | none | Slack |
 | [SleepBot](robots/sleepbot.md) | Unknown | unknown | none | SleepBot |
 | [SofyaBot](robots/sofyabot.md) | Sofya | ai-search | both | Sofya |
 | [Sogou web spider](robots/sogou-web-spider.md) | Sogou | search-engine | none | Sogou |
-| [SpiderFoot](robots/spiderfoot.md) | Intel 471 (SpiderFoot HX); the open-source version is run by its users | other | none | SpiderFoot |
+| [SpiderFoot](robots/spiderfoot.md) | Intel 471 (SpiderFoot HX); the open-source version is run by its users | security | none | SpiderFoot |
 | [SplitSignalBot](robots/splitsignalbot.md) | Semrush | seo | none | Semrush |
 | [Stretchoid](robots/stretchoid.md) | Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com) | research | none | Stretchoid |
 | [Stripe](robots/stripe.md) | Stripe | webhook | ip-list | Stripe |

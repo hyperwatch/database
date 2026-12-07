@@ -3,7 +3,7 @@ name: Shodan
 operator: Shodan
 website: https://www.shodan.io
 documentation: https://book.shodan.io/behind-the-scenes/crawler-algorithm/
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Shodan
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # Shodan
@@ -78,7 +78,7 @@ Nothing documented.
 
 ## Sources
 
-- https://help.shodan.io/the-basics/what-is-shodan (checked 2026-11-19)
+- https://help.shodan.io/the-basics/what-is-shodan (checked 2026-12-07)
 - https://help.shodan.io/the-basics/on-demand-scanning (checked 2026-11-19)
 - https://help.shodan.io/ (checked 2026-11-19)
 - https://book.shodan.io/behind-the-scenes/crawler-algorithm/ (checked 2026-11-19)
