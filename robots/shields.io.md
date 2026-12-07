@@ -3,7 +3,7 @@ name: Shields.io
 operator: Shields.io (open-source project)
 website: https://shields.io
 documentation: https://github.com/badges/shields/blob/master/doc/production-hosting.md
-category: other
+category: user-triggered
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Shields.io
   identity: Shields.io
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # Shields.io
@@ -30,6 +30,9 @@ Badges that fetch a URL chosen by the badge's author include the endpoint badge
 (`/website?url=…`), which sends a `HEAD` request to report whether the site is up. These come from
 the source code (`services/endpoint`, `services/dynamic`, `services/website`), not from a page about
 the robot.
+
+Shields says that for the endpoint badge, the URL is "provided to Shields through the query string.
+Shields fetches it and formats the badge." Cache behavior is "configurable, subject to the Shields minimum".
 
 The production configuration sets an 8-second request timeout. The default response size limit is
 10 MB (`fetchLimitBytes` in `config/default.yml`). `robots.txt` handling is not documented.
@@ -71,8 +74,9 @@ Nothing else documented.
 
 ## Sources
 
-- https://github.com/badges/shields/blob/master/doc/production-hosting.md (checked 2026-10-15)
+- https://github.com/badges/shields/blob/master/doc/production-hosting.md (checked 2026-12-07)
 - https://github.com/badges/shields/blob/master/core/base-service/got-config.js (checked 2026-10-15)
 - https://github.com/badges/shields/blob/master/config/shields-io-production.yml (checked 2026-10-15)
 - https://github.com/badges/shields/blob/master/config/default.yml (checked 2026-10-15)
 - https://github.com/badges/shields/blob/master/services/website/website.service.js (checked 2026-10-15)
+- https://shields.io/badges/endpoint-badge (checked 2026-12-07)

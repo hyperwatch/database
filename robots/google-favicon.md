@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Google Favicon
   identity: Google Proxy
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # Google Favicon
@@ -90,10 +90,10 @@ user-triggered fetchers' pool it gets `Google Proxy`, from the special crawlers'
 
 ## Sources
 
-- https://web.archive.org/web/20230302032029/https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers (checked 2026-10-15)
-- https://web.archive.org/web/20230602052051/https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers (checked 2026-10-15)
+- https://web.archive.org/web/20230302032029/https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers (checked 2026-12-07)
+- https://web.archive.org/web/20230602052051/https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers (checked 2026-12-07)
 - https://web.archive.org/web/20200101210337/https://support.google.com/webmasters/answer/1061943?hl=en (checked 2026-10-15)
-- https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers (checked 2026-10-15)
-- https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers (checked 2026-10-15)
+- https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers (checked 2026-12-07)
+- https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers (checked 2026-12-07)
 - https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests (checked 2026-10-15)
-- https://developers.google.com/search/docs/appearance/favicon-in-search (checked 2026-10-15)
+- https://developers.google.com/search/docs/appearance/favicon-in-search (checked 2026-12-07)

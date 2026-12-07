@@ -3,7 +3,7 @@ name: CensysInspect
 operator: Censys, Inc.
 website: https://censys.com
 documentation: https://docs.censys.com/docs/opt-out-of-data-collection
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: CensysInspect
   identity: Censys
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # CensysInspect
@@ -100,7 +100,7 @@ open-source project.
 ## Sources
 
 - https://docs.censys.com/docs/opt-out-of-data-collection (and its `.md` version, checked 2026-11-19)
-- https://docs.censys.com/docs/internet-scanning (checked 2026-11-19)
+- https://docs.censys.com/docs/internet-scanning (checked 2026-12-07)
 - https://docs.censys.com/docs/scanning-faq (checked 2026-11-19)
-- https://about.censys.io/ (checked 2026-11-19)
+- https://about.censys.io/ (checked 2026-12-07)
 - Reverse and forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

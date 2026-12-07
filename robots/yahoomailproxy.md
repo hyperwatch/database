@@ -3,7 +3,7 @@ name: YahooMailProxy
 operator: Yahoo
 website: https://www.yahoo.com
 documentation: https://senders.yahooinc.com/mail-proxy-servers/
-category: other
+category: user-triggered
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Yahoo
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # YahooMailProxy
@@ -95,7 +95,7 @@ Where it falls short:
 
 ## Sources
 
-- https://senders.yahooinc.com/mail-proxy-servers/ (checked 2026-11-19)
+- https://senders.yahooinc.com/mail-proxy-servers/ (checked 2026-12-07)
 - https://help.yahoo.com/kb/SLN28749.html (checked 2026-10-15)
 - https://help.yahoo.com/kb/yahoo-mail-proxy-SLN28749.html (checked 2026-11-19)
 - https://geoip.yahoo.net/georeport.csv (checked 2026-10-15)

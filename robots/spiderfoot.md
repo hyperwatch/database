@@ -3,7 +3,7 @@ name: SpiderFoot
 operator: Intel 471 (SpiderFoot HX); the open-source version is run by its users
 website: https://www.spiderfoot.net
 documentation: https://github.com/smicallef/spiderfoot
-category: other
+category: security
 robots_txt_token: null
 respects_robots_txt: no
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Firefox
   identity: SpiderFoot
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # SpiderFoot
@@ -89,6 +89,6 @@ The source code is at https://github.com/smicallef/spiderfoot (version 4.0 on 20
 
 ## Sources
 
-- https://github.com/smicallef/spiderfoot (README, `sf.py`, `modules/sfp_spider.py`, `spiderfoot/helpers.py`, checked 2026-10-15)
+- https://github.com/smicallef/spiderfoot (README, `sf.py`, `modules/sfp_spider.py`, `spiderfoot/helpers.py`, checked 2026-12-07)
 - https://www.spiderfoot.net/ (redirects to https://www.intel471.com/, checked 2026-10-15)
 - https://intel471.com/company/press-releases/intel-471-acquires-spiderfoot (checked 2026-10-15)

@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: ev-crawler
   identity: Headline
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # ev-crawler
@@ -94,5 +94,5 @@ Nothing else documented.
 
 ## Sources
 
-- https://headline.com/web-crawler/ (checked 2026-10-15, reached from https://headline.com/legal/crawler)
+- https://headline.com/web-crawler/ (checked 2026-12-07, reached from https://headline.com/legal/crawler)
 - https://knownagents.com/agents/ev-crawler (checked 2026-10-15)

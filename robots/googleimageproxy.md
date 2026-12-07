@@ -3,7 +3,7 @@ name: GoogleImageProxy
 operator: Google
 website: https://mail.google.com
 documentation: https://knowledge.workspace.google.com/admin/gmail/advanced/set-up-an-image-url-proxy-allowlist
-category: other
+category: user-triggered
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: GoogleImageProxy
   identity: Google Proxy
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # GoogleImageProxy
@@ -89,7 +89,7 @@ its user-triggered fetchers' pool it gets `Google Proxy`, from the special crawl
 
 ## Sources
 
-- https://knowledge.workspace.google.com/admin/gmail/advanced/set-up-an-image-url-proxy-allowlist (checked 2026-10-15, redirected from https://support.google.com/a/answer/3299041)
+- https://knowledge.workspace.google.com/admin/gmail/advanced/set-up-an-image-url-proxy-allowlist (checked 2026-12-07, redirected from https://support.google.com/a/answer/3299041)
 - https://support.google.com/mail/answer/145919 (checked 2026-10-15)
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers (checked 2026-10-15)
 - https://www-2018.scientiamobile.com/?p=20076 (checked 2026-10-15)

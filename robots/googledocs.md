@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: GoogleDocs
   identity: Google Proxy
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # GoogleDocs
@@ -90,8 +90,8 @@ user-triggered fetchers' pool: from it they get `Google Proxy`, from the special
 
 ## Sources
 
-- https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers (checked 2026-10-15)
-- https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers (checked 2026-10-15)
+- https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers (checked 2026-12-07)
+- https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers (checked 2026-12-07)
 - https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests (checked 2026-10-15)
 - https://support.google.com/docs/answer/3093342 (checked 2026-10-15)
 - https://support.google.com/docs/answer/3093339 (checked 2026-10-15)

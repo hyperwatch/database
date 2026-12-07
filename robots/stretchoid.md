@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Stretchoid
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # Stretchoid
@@ -73,7 +73,7 @@ Nothing documented.
 
 ## Sources
 
-- https://stretchoid.com/ (checked 2026-11-19)
+- https://stretchoid.com/ (checked 2026-12-07)
 - https://stretchoid.com/robots.txt (checked 2026-11-19: 404)
 - `whois stretchoid.com` (checked 2026-11-19)
 - Reverse and forward DNS lookups through 1.1.1.1 and 8.8.8.8 (checked 2026-11-19)

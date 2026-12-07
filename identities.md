@@ -103,7 +103,7 @@ signature" needs the `webbotauth` module (off by default).
 | OpenAI GPTBot | `GPTBot` | published list | [GPTBot](robots/gptbot.md) | 2026-11 |
 | OpenAI SearchBot | `OAI-SearchBot` | published list | [OAI-SearchBot](robots/oai-searchbot.md) | 2026-11 |
 | Parallel | `ShapBot`; signed only `https://shap-user.parallel.ai` | cloud hostname `.googleusercontent.com`, verified signature `https://shapbot.parallel.ai` or published list; any user agent: verified signature `https://shap-user.parallel.ai` | [ShapBot](robots/shapbot.md), [Shap-User](robots/shap-user.md) | 2026-11 |
-| PayPal | `PayPal`, `PayPal IPN` | forward-confirmed hostname `.paypal.com` | - (notifications, not a robot) | 2026-11 |
+| PayPal | `PayPal`, `PayPal IPN` | forward-confirmed hostname `.paypal.com` | [PayPal](robots/paypal.md) | 2026-11 |
 | Perplexity | `PerplexityBot`, `Perplexity-User` | published lists | [PerplexityBot](robots/perplexitybot.md), [Perplexity-User](robots/perplexity-user.md) | 2026-11 |
 | PetalBot | `PetalBot` | forward-confirmed hostname `petalbot-*.petalsearch.com` | [PetalBot](robots/petalbot.md) | 2026-11 |
 | Pingdom | `PingdomBot` | forward-confirmed hostname `s*.pingdom.com` or published list | [PingdomBot](robots/pingdombot.md) | 2026-11 |
@@ -132,7 +132,7 @@ signature" needs the `webbotauth` module (off by default).
 | Sogou | `Sogou web spider`, `Sogou Pic Spider`; hostname only `sogouspider-*.crawl.sogou.com` (forward-confirmed) | forward-confirmed hostname `sogouspider-*.crawl.sogou.com` | [Sogou web spider](robots/sogou-web-spider.md) | 2026-11 |
 | SpiderFoot | hostname only `.hx.spiderfoot.net`; signature `6877bffcee5eb4b80f4f974d7697e809` | unconfirmed hostname or signature | [SpiderFoot](robots/spiderfoot.md) | - |
 | Stretchoid | hostname only `azpd*.stretchoid.com` (forward-confirmed) | forward-confirmed hostname `azpd*.stretchoid.com` | [Stretchoid](robots/stretchoid.md) | - |
-| Stripe | `Stripe`, `Stripebot`; hostname only `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` (forward-confirmed) | forward-confirmed hostname `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` | [Stripebot](robots/stripebot.md); `Stripe` is Stripe's webhooks, not a robot | 2026-11 |
+| Stripe | `Stripe`, `Stripebot`; hostname only `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` (forward-confirmed) | forward-confirmed hostname `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` | [Stripe](robots/stripe.md) (webhooks), [Stripebot](robots/stripebot.md) | 2026-11 |
 | Substack | signed only `https://substack.com` | any user agent: verified signature `https://substack.com` | [SubstackContentFetch](robots/substackcontentfetch.md) | 2026-11 |
 | threadsearch | signed only `https://threadsearch.app` | any user agent: verified signature `https://threadsearch.app` | [threadsearch](robots/threadsearch.md) | - |
 | TikTok | `TikTokSpider` | unconfirmed hostname `.crawl.bytedance.com` or cloud hostname `.ap-southeast-1.compute.amazonaws.com` | [TikTokSpider](robots/tiktokspider.md) | 2026-11 |
@@ -143,7 +143,7 @@ signature" needs the `webbotauth` module (off by default).
 | Uptime Robot | `UptimeRobot` | forward-confirmed hostname `checker-*.uptimerobot.com` or published list | [UptimeRobot](robots/uptimerobot.md) | 2026-11 |
 | Velen | `VelenPublicWebCrawler` | cloud hostname `.googleusercontent.com` | [VelenPublicWebCrawler](robots/velenpublicwebcrawler.md) | 2026-11 |
 | WebMeUp | `AwarioBot`, `BLEXBot` | forward-confirmed hostname `pot*.webmeup.com` | [AwarioBot](robots/awariobot.md), [BLEXBot](robots/blexbot.md) | 2026-11 |
-| Wise | `TransferWise-Webhook` | cloud hostname `.eu-central-1.compute.amazonaws.com` | - (webhooks, not a robot) | 2026-11 |
+| Wise | `TransferWise-Webhook` | cloud hostname `.eu-central-1.compute.amazonaws.com` | [TransferWise-Webhook](robots/transferwise-webhook.md) | 2026-11 |
 | Yahoo | `Yahoo`, `Yahoo! Slurp`, `YahooMailProxy`; signed only `https://ecp.yusercontent.com` | unconfirmed hostname `.crawl.yahoo.net` (`Yahoo`, `Yahoo! Slurp`), `.yahoo.net` (`YahooMailProxy`); any user agent: verified signature `https://ecp.yusercontent.com` | [Slurp](robots/slurp.md), [YahooMailProxy](robots/yahoomailproxy.md) (old user agent, or signed) | 2026-11 |
 | Yandex | `YandexBot`, `YandexImages`, `YandexMobileBot`, `YandexAccessibilityBot`; hostname only `*.spider.yandex.com` (forward-confirmed) | forward-confirmed hostname `*.spider.yandex.com` | [YandexBot](robots/yandexbot.md) | 2026-11 |
 | You.com | `YouBot`; hostname only `youbot-*.search.you.com` (forward-confirmed) | forward-confirmed hostname `youbot-*.search.you.com`, verified signature `https://you.com` or inline range `68.67.112.0/24` | [YouBot](robots/youbot.md) | 2026-11 |

@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: VelenPublicWebCrawler
   identity: Velen
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # VelenPublicWebCrawler
@@ -79,5 +79,5 @@ Problems and feedback go to engineering@velen.io.
 
 ## Sources
 
-- https://velen.io/crawler (checked 2026-10-15)
+- https://velen.io/crawler (checked 2026-12-07)
 - https://knownagents.com/agents/velenpublicwebcrawler (checked 2026-10-15)

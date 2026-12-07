@@ -3,7 +3,7 @@ name: internet-census.org
 operator: Internet Census Group (led by BitSight Technologies, Inc.)
 website: https://www.internet-census.org
 documentation: https://www.internet-census.org/home.html
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: null
   identity: Internet Census
-last_checked: 2026-11-19
+last_checked: 2026-12-07
 ---
 
 # internet-census.org
@@ -77,6 +77,6 @@ The site's footer reads "© 2024 Internet Census Group".
 
 ## Sources
 
-- https://www.internet-census.org/home.html (redirect from https://internet-census.org/, checked 2026-11-19)
-- https://www.internet-census.org/about-us.html (checked 2026-11-19)
+- https://www.internet-census.org/home.html (redirect from https://internet-census.org/, checked 2026-12-07)
+- https://www.internet-census.org/about-us.html (checked 2026-12-07)
 - https://www.internet-census.org/privacy-policy.html (checked 2026-11-19)

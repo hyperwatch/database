@@ -14,7 +14,7 @@ verification:
 hyperwatch:
   family: Stripebot
   identity: Stripe
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # Stripebot
@@ -72,9 +72,10 @@ Stripebot.
 ## Misc
 
 - Stripe's webhook requests (`Stripe/1.0 (+https://stripe.com/docs/webhooks)`, family `Stripe`)
-  are not a robot. Hyperwatch gives them the same identity under the same rule.
+  have their own file, [Stripe](stripe.md), category `webhook`. Hyperwatch gives them the same
+  identity under the same rule.
 - Contact: stripebot@stripe.com.
 
 ## Sources
 
-- https://docs.stripe.com/stripebot-crawler (checked 2026-10-15)
+- https://docs.stripe.com/stripebot-crawler (checked 2026-12-07)
