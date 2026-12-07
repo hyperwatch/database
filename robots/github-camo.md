@@ -3,7 +3,7 @@ name: github-camo
 operator: GitHub
 website: https://github.com
 documentation: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls
-category: other
+category: user-triggered
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: github-camo
   identity: GitHub Camo
-last_checked: 2026-11-12
+last_checked: 2026-12-07
 ---
 
 # github-camo
@@ -98,7 +98,7 @@ Where it falls short:
 
 ## Sources
 
-- https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls (checked 2026-10-15)
+- https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls (checked 2026-12-07)
 - https://github.blog/news-insights/product-news/proxying-user-images (checked 2026-10-15)
 - https://github.com/atmos/camo (checked 2026-10-15)
 - https://api.github.com/meta (checked 2026-11-12)

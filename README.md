@@ -81,12 +81,12 @@ for adding or updating robots.
 | [ForestEngine](robots/forestengine.md) | F.O.R.E.S.T. L.L.C (Forest) | research | ip-list | Forest |
 | [fyndbot](robots/fyndbot.md) | Fynd | search-engine | none | - |
 | [GenomeCrawlerd](robots/genomecrawlerd.md) | Nokia (Deepfield) | other | ip-list | Deepfield |
-| [github-camo](robots/github-camo.md) | GitHub | other | none | GitHub Camo |
+| [github-camo](robots/github-camo.md) | GitHub | user-triggered | none | GitHub Camo |
 | [Google Favicon](robots/google-favicon.md) | Google | other | none | Google Proxy |
 | [Google-Agent](robots/google-agent.md) | Google | ai-assistant | ip-list | Google Agent |
 | [Googlebot](robots/googlebot.md) | Google | search-engine | both | Googlebot |
 | [GoogleDocs](robots/googledocs.md) | Google | other | none | Google Proxy |
-| [GoogleImageProxy](robots/googleimageproxy.md) | Google | other | none | Google Proxy |
+| [GoogleImageProxy](robots/googleimageproxy.md) | Google | user-triggered | none | Google Proxy |
 | [GooglePlusBot](robots/googleplusbot.md) | Google | social-preview | none | Google Proxy |
 | [GPTBot](robots/gptbot.md) | OpenAI | ai-training | ip-list | OpenAI GPTBot |
 | [HackerTarget](robots/hackertarget.md) | Hacker Target Pty Ltd | research | reverse-dns | HackerTarget |
@@ -161,7 +161,7 @@ for adding or updating robots.
 | [SeznamBot](robots/seznambot.md) | Seznam.cz, a.s. | search-engine | both | Seznam |
 | [Shap-User](robots/shap-user.md) | Parallel Web Systems | ai-assistant | web-bot-auth | Parallel |
 | [ShapBot](robots/shapbot.md) | Parallel Web Systems | ai-search | ip-list | Parallel |
-| [Shields.io](robots/shields.io.md) | Shields.io (open-source project) | other | none | Shields.io |
+| [Shields.io](robots/shields.io.md) | Shields.io (open-source project) | user-triggered | none | Shields.io |
 | [Shodan](robots/shodan.md) | Shodan | research | none | Shodan |
 | [Sirportly t.co expander](robots/sirportly.md) | Krystal Hosting Ltd (Sirportly) | other | none | Sirportly |
 | [SiteAuditBot](robots/siteauditbot.md) | Semrush | seo | both | Semrush |
@@ -189,7 +189,7 @@ for adding or updating robots.
 | [VivianCrawler](robots/viviancrawler.md) | unknown | search-engine | none | - |
 | [yacybot](robots/yacybot.md) | YaCy users (open-source peer-to-peer search engine project) | search-engine | none | - |
 | [Yahoo! Slurp](robots/slurp.md) | Yahoo | search-engine | none | Yahoo |
-| [YahooMailProxy](robots/yahoomailproxy.md) | Yahoo | other | ip-list | Yahoo |
+| [YahooMailProxy](robots/yahoomailproxy.md) | Yahoo | user-triggered | ip-list | Yahoo |
 | [YandexBot](robots/yandexbot.md) | Yandex | search-engine | reverse-dns | Yandex |
 | [YepBot](robots/yepbot.md) | Ahrefs (Yep) | search-engine | both | Ahrefs |
 | [Yeti](robots/yeti.md) | Naver | search-engine | both | Naver |
