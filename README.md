@@ -130,6 +130,7 @@ for adding or updating robots.
 | [OAI-SearchBot](robots/oai-searchbot.md) | OpenAI | ai-search | ip-list | OpenAI SearchBot |
 | [OctenSearchBot](robots/octensearchbot.md) | Octen | ai-search | web-bot-auth | Octen |
 | [Pandalytics](robots/pandalytics.md) | Domainsbot Inc. | marketing | web-bot-auth | DomainsBot |
+| [PayPal](robots/paypal.md) | PayPal | webhook | none | PayPal |
 | [Perplexity-User](robots/perplexity-user.md) | Perplexity AI | ai-assistant | ip-list | Perplexity |
 | [PerplexityBot](robots/perplexitybot.md) | Perplexity AI | ai-search | ip-list | Perplexity |
 | [PetalBot](robots/petalbot.md) | Huawei (Petal Search) | search-engine | reverse-dns | PetalBot |
@@ -171,11 +172,13 @@ for adding or updating robots.
 | [SpiderFoot](robots/spiderfoot.md) | Intel 471 (SpiderFoot HX); the open-source version is run by its users | other | none | SpiderFoot |
 | [SplitSignalBot](robots/splitsignalbot.md) | Semrush | seo | none | Semrush |
 | [Stretchoid](robots/stretchoid.md) | Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com) | research | none | Stretchoid |
+| [Stripe](robots/stripe.md) | Stripe | webhook | ip-list | Stripe |
 | [Stripebot](robots/stripebot.md) | Stripe | other | reverse-dns | Stripe |
 | [SubstackContentFetch](robots/substackcontentfetch.md) | Substack | unknown | web-bot-auth | Substack |
 | [TalarionSearchBot](robots/talarionsearchbot.md) | Talarion, Inc. | ai-search | none | - |
 | [threadsearch](robots/threadsearch.md) | threadsearch | search-engine | web-bot-auth | threadsearch |
 | [TikTokSpider](robots/tiktokspider.md) | TikTok (ByteDance), by its user agent; not confirmed by TikTok documentation | unknown | none | TikTok |
+| [TransferWise-Webhook](robots/transferwise-webhook.md) | Wise | webhook | ip-list | Wise |
 | [trendictionbot](robots/trendictionbot.md) | Trendiction S.A. (Luxembourg) | marketing | none | - |
 | [TruvonBot](robots/truvonbot.md) | Truvon | ai-search | web-bot-auth | Truvon |
 | [TUM GINO](robots/tum-gino.md) | Technical University of Munich (Chair of Network Architectures and Services) | research | both | TUM |

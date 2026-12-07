@@ -17,7 +17,8 @@ run applies the same rules and the diff shows only what changed.
 
 A robot is anything that fetches pages on its own or on someone's behalf: crawlers, AI fetchers,
 link previews, feed readers, monitoring, image proxies. Webhook senders (payment notifications)
-are not robots: list them in `identities.md` only.
+get a robot file too, with `category: webhook`: applications decide by category. They have no
+`robots.txt` token (`robots_txt_token: null`).
 
 ## Sources
 

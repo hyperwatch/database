@@ -72,7 +72,8 @@ Stripebot.
 ## Misc
 
 - Stripe's webhook requests (`Stripe/1.0 (+https://stripe.com/docs/webhooks)`, family `Stripe`)
-  are not a robot. Hyperwatch gives them the same identity under the same rule.
+  have their own file, [Stripe](stripe.md), category `webhook`. Hyperwatch gives them the same
+  identity under the same rule.
 - Contact: stripebot@stripe.com.
 
 ## Sources
