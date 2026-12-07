@@ -3,7 +3,7 @@ name: Slack-ImgProxy
 operator: Slack
 website: https://slack.com
 documentation: https://api.slack.com/robots
-category: other
+category: user-triggered
 robots_txt_token: null
 respects_robots_txt: no
 verification:
