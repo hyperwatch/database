@@ -7,8 +7,8 @@ category: social-preview
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
-  method: ip-list
-  ip_list: https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7&ServiceAreas=Skype
+  method: none
+  ip_list: null
   hostnames: []
 hyperwatch:
   family: SkypeUriPreview
@@ -52,7 +52,7 @@ https://endpoints.office.com/endpoints/worldwide?clientrequestid=<GUID>&ServiceA
 array of endpoint sets, each with `ips` and `urls`), described at
 https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges. On 2026-12-07 the
 service's latest version was 2026113000. Endpoint sets 11 and 12 hold the addresses: 9 prefixes
-together (`52.112.0.0/14`, `52.122.0.0/15` and 7 IPv6 prefixes). Microsoft does not say that
+together (2 IPv4, 7 IPv6). Microsoft does not say that
 SkypeUriPreview uses them. Requests seen with this user agent on 2026-12-07 all came from these
 prefixes. No reverse DNS hostname or ASN is documented.
 

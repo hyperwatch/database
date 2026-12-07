@@ -165,7 +165,7 @@ for adding or updating robots.
 | [Shodan](robots/shodan.md) | Shodan | research | none | Shodan |
 | [Sirportly t.co expander](robots/sirportly.md) | Krystal Hosting Ltd (Sirportly) | other | none | Sirportly |
 | [SiteAuditBot](robots/siteauditbot.md) | Semrush | seo | both | Semrush |
-| [SkypeUriPreview](robots/skypeuripreview.md) | Microsoft | social-preview | ip-list | Microsoft Teams |
+| [SkypeUriPreview](robots/skypeuripreview.md) | Microsoft | social-preview | none | Microsoft Teams |
 | [Slack-ImgProxy](robots/slack-imgproxy.md) | Slack | other | none | Slack |
 | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md) | Slack | social-preview | none | Slack |
 | [SleepBot](robots/sleepbot.md) | Unknown | unknown | none | SleepBot |

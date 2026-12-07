@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Slackbot-LinkExpanding
   identity: Slack
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # Slackbot-LinkExpanding
