@@ -77,7 +77,7 @@ for adding or updating robots.
 | [ExaSearchBot-Images](robots/exasearchbot-images.md) | Exa | ai-search | web-bot-auth | Exa |
 | [ExaUser](robots/exauser.md) | Exa | ai-assistant | web-bot-auth | Exa |
 | [facebookexternalhit](robots/facebookexternalhit.md) | Meta | social-preview | ip-list | Facebook |
-| [FlipboardProxy](robots/flipboardproxy.md) | Flipboard | other | none | Flipboard |
+| [FlipboardProxy](robots/flipboardproxy.md) | Flipboard | social-preview | none | Flipboard |
 | [ForestEngine](robots/forestengine.md) | F.O.R.E.S.T. L.L.C (Forest) | research | ip-list | Forest |
 | [fyndbot](robots/fyndbot.md) | Fynd | search-engine | none | - |
 | [GenomeCrawlerd](robots/genomecrawlerd.md) | Nokia (Deepfield) | other | ip-list | Deepfield |

@@ -3,7 +3,7 @@ name: FlipboardProxy
 operator: Flipboard
 website: https://flipboard.com
 documentation: https://about.flipboard.com/proxy-service/
-category: other
+category: social-preview
 robots_txt_token: FlipboardProxy
 respects_robots_txt: unknown
 verification:
@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: FlipboardProxy
   identity: Flipboard
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # FlipboardProxy
@@ -78,4 +78,4 @@ The page (published 2023-03-09) points to Flipboard's help center for questions.
 
 ## Sources
 
-- https://about.flipboard.com/proxy-service/ (checked 2026-10-15)
+- https://about.flipboard.com/proxy-service/ (checked 2026-12-07)
