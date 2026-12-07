@@ -51,8 +51,7 @@ None published for this robot. Telegram publishes a list of its network ranges a
 https://core.telegram.org/resources/cidr.txt (plain text, one prefix per line, 14 prefixes on
 2026-12-07: 9 IPv4 and 5 IPv6, no generation date; the server's `Last-Modified` header says
 2021-10-01). No page of core.telegram.org or telegram.org checked says what the list is for or that
-it covers this robot. It contains `149.154.160.0/20`, which includes the address of the request
-described below.
+it covers this robot. One of its prefixes includes the address of the request described below.
 
 ### Observed
 
