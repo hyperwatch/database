@@ -200,7 +200,7 @@ for adding or updating robots.
 | `name` | The robot's name, as in its user agent |
 | `operator` | The company or project running it |
 | `website`, `documentation` | Home page and robot documentation page |
-| `category` | `search-engine`, `ai-training`, `ai-search`, `ai-assistant`, `seo`, `social-preview`, `archive`, `research`, `monitoring`, `marketing`, `other` or `unknown` |
+| `category` | `search-engine`, `ai-training`, `ai-search`, `ai-assistant`, `seo`, `social-preview`, `archive`, `research`, `monitoring`, `marketing`, `user-triggered`, `security`, `webhook`, `other` or `unknown` |
 | `robots_txt_token` | The `User-agent:` value it obeys in `robots.txt` |
 | `respects_robots_txt` | What the operator states: `yes`, `partial`, `no` or `unknown` |
 | `verification.method` | `ip-list`, `reverse-dns`, `both`, `web-bot-auth` or `none` |
@@ -209,6 +209,13 @@ for adding or updating robots.
 | `hyperwatch.family` | Agent family returned by `@hyperwatch/useragent` |
 | `hyperwatch.identity` | Identity set by Hyperwatch when the robot is verified, or `null` |
 | `last_checked` | Date the sources were last checked |
+
+The categories added for applications that decide by category:
+
+- `user-triggered`: fetches a page or an image because a person asked for it at that moment (an
+  image proxy for people reading mail or a page, a badge being viewed). Not a crawl set up in advance.
+- `security`: scans the web or the Internet for threats, vulnerabilities, exposure or brand abuse.
+- `webhook`: sends the notifications of an integration (payment notifications).
 
 ## Rules
 
