@@ -27,8 +27,11 @@ is Stripe's crawler.
 ## Behavior
 
 Stripe documents the addresses "webhook notifications can come from" and the `Stripe-Signature`
-header its webhook endpoints verify. Request rate, retries, JavaScript rendering and `robots.txt`
-handling are not documented on the pages checked.
+header its webhook endpoints verify. A delivery that fails is retried: in live mode, Stripe
+"attempts to deliver events to your destination for up to three days with an exponential back
+off"; in a sandbox, "three times over the course of a few hours". Stripe doesn't guarantee the
+order of events. Request rate, JavaScript rendering and `robots.txt` handling are not documented on
+the pages checked.
 
 ## User agents
 
