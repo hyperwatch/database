@@ -81,7 +81,7 @@ robots run.
 - Slack's other robots: `Slack-ImgProxy 0.19 (+https://api.slack.com/robots)` fetches and caches
   images posted in channels, and `Slackbot 1.0 (+https://api.slack.com/robots)` makes other
   requests (API calls to integrated services, outgoing webhooks). Hyperwatch parses them as
-  `Slack-ImgProxy` and `Slackbot` and gives them no identity.
+  `Slack-ImgProxy` (see [Slack-ImgProxy](slack-imgproxy.md)) and `Slackbot`; it gives `Slackbot` no identity.
 
 ## Sources
 

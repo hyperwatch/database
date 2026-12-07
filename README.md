@@ -47,6 +47,7 @@ for adding or updating robots.
 | [BluechipBacklinks](robots/bluechipbacklinks.md) | Bluechip Backlinks | seo | none | Bluechip Backlinks |
 | [bne.es_bot](robots/bne.es_bot.md) | Biblioteca Nacional de España (BNE), Archivo de la Web Española | archive | none | - |
 | [bnf.fr_bot](robots/bnf.fr_bot.md) | Bibliothèque nationale de France (BnF) | archive | none | BnF.fr |
+| [Bravebot](robots/bravebot.md) | Brave Software | search-engine | none | Brave |
 | [Buck](robots/buck.md) | Hypefactors | marketing | none | - |
 | [Bytespider](robots/bytespider.md) | ByteDance | unknown | none | Bytespider |
 | [CCBot](robots/ccbot.md) | Common Crawl Foundation | archive | both | Common Crawl |
@@ -164,6 +165,8 @@ for adding or updating robots.
 | [Shodan](robots/shodan.md) | Shodan | research | none | Shodan |
 | [Sirportly t.co expander](robots/sirportly.md) | Krystal Hosting Ltd (Sirportly) | other | none | Sirportly |
 | [SiteAuditBot](robots/siteauditbot.md) | Semrush | seo | both | Semrush |
+| [SkypeUriPreview](robots/skypeuripreview.md) | Microsoft | social-preview | ip-list | Microsoft Teams |
+| [Slack-ImgProxy](robots/slack-imgproxy.md) | Slack | other | none | Slack |
 | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md) | Slack | social-preview | none | Slack |
 | [SleepBot](robots/sleepbot.md) | Unknown | unknown | none | SleepBot |
 | [SofyaBot](robots/sofyabot.md) | Sofya | ai-search | both | Sofya |
@@ -174,6 +177,7 @@ for adding or updating robots.
 | [Stripebot](robots/stripebot.md) | Stripe | other | reverse-dns | Stripe |
 | [SubstackContentFetch](robots/substackcontentfetch.md) | Substack | unknown | web-bot-auth | Substack |
 | [TalarionSearchBot](robots/talarionsearchbot.md) | Talarion, Inc. | ai-search | none | - |
+| [TelegramBot](robots/telegrambot.md) | Telegram | social-preview | none | Telegram |
 | [threadsearch](robots/threadsearch.md) | threadsearch | search-engine | web-bot-auth | threadsearch |
 | [TikTokSpider](robots/tiktokspider.md) | TikTok (ByteDance), by its user agent; not confirmed by TikTok documentation | unknown | none | TikTok |
 | [trendictionbot](robots/trendictionbot.md) | Trendiction S.A. (Luxembourg) | marketing | none | - |
