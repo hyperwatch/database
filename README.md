@@ -167,7 +167,7 @@ for adding or updating robots.
 | [Sirportly t.co expander](robots/sirportly.md) | Krystal Hosting Ltd (Sirportly) | other | none | Sirportly |
 | [SiteAuditBot](robots/siteauditbot.md) | Semrush | seo | both | Semrush |
 | [SkypeUriPreview](robots/skypeuripreview.md) | Microsoft | social-preview | none | Microsoft Teams |
-| [Slack-ImgProxy](robots/slack-imgproxy.md) | Slack | other | none | Slack |
+| [Slack-ImgProxy](robots/slack-imgproxy.md) | Slack | user-triggered | none | Slack |
 | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md) | Slack | social-preview | none | Slack |
 | [SleepBot](robots/sleepbot.md) | Unknown | unknown | none | SleepBot |
 | [SofyaBot](robots/sofyabot.md) | Sofya | ai-search | both | Sofya |
