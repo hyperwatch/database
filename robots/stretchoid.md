@@ -3,7 +3,7 @@ name: Stretchoid
 operator: Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com)
 website: https://stretchoid.com
 documentation: https://stretchoid.com/
-category: research
+category: security
 robots_txt_token: null
 respects_robots_txt: unknown
 verification:
