@@ -20,6 +20,9 @@ link previews, feed readers, monitoring, image proxies. Webhook senders (payment
 get a robot file too, with `category: webhook`: applications decide by category. They have no
 `robots.txt` token (`robots_txt_token: null`).
 
+One category per robot: its primary purpose, from the operator's description. Other uses go in the
+description. A robot with its own token gets its own file and category.
+
 ## Sources
 
 1. The operator's own pages first: its bot documentation, published IP lists, `robots.txt` help.
