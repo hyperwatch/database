@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: amazon-Quick-on-behalf-of
   identity: Amazon Quick
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # amazon-Quick-on-behalf-of
@@ -111,5 +111,5 @@ the same 26 ranges as the table.
 
 ## Sources
 
-- https://docs.aws.amazon.com/quick/latest/userguide/web-crawler-integration.html (checked 2026-10-15, as `.md`)
+- https://docs.aws.amazon.com/quick/latest/userguide/web-crawler-integration.html (checked 2026-12-07)
 - https://docs.aws.amazon.com/quick/latest/userguide/regions.html (checked 2026-10-15)

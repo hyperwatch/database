@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Sirportly t.co expander
   identity: Sirportly
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # Sirportly t.co expander
@@ -65,5 +65,5 @@ which found nothing about it.
 
 ## Sources
 
-- https://sirportly.com (checked 2026-10-15)
+- https://sirportly.com (checked 2026-12-07)
 - https://sirportly.com/docs (checked 2026-10-15)

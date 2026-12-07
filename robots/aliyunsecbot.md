@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: AliyunSecBot
   identity: AliyunSecBot
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # AliyunSecBot
@@ -77,7 +77,7 @@ Nothing documented.
 
 ## Sources
 
-- https://www.alibabacloud.com/help/en/security-center/ (no mention of AliyunSecBot, checked 2026-10-15)
+- https://www.alibabacloud.com/help/en/security-center/ (no mention of AliyunSecBot, checked 2026-12-07)
 - https://knownagents.com/agents/aliyunsecbot (checked 2026-10-15)
 - https://raw.githubusercontent.com/monperrus/crawler-user-agents/master/crawler-user-agents.json (checked 2026-10-15)
 - `whois 8.217.0.0` and `whois -h whois.radb.net 8.217.0.0/16` (checked 2026-10-15)

@@ -14,7 +14,7 @@ verification:
 hyperwatch:
   family: Stripebot
   identity: Stripe
-last_checked: 2026-11-10
+last_checked: 2026-12-07
 ---
 
 # Stripebot
@@ -78,4 +78,4 @@ Stripebot.
 
 ## Sources
 
-- https://docs.stripe.com/stripebot-crawler (checked 2026-10-15)
+- https://docs.stripe.com/stripebot-crawler (checked 2026-12-07)

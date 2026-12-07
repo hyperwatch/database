@@ -13,7 +13,7 @@ verification:
 hyperwatch:
   family: Riddler
   identity: Riddler
-last_checked: 2026-10-15
+last_checked: 2026-12-07
 ---
 
 # Riddler
@@ -87,8 +87,8 @@ the time, despite the statement on its page.
 
 ## Sources
 
-- https://riddler.io/about (did not resolve, 2026-10-15)
-- https://web.archive.org/web/20200318232653/https://riddler.io/about (checked 2026-10-15)
+- https://riddler.io/about (did not resolve, 2026-12-07)
+- https://web.archive.org/web/20200318232653/https://riddler.io/about (checked 2026-12-07)
 - https://web.archive.org/web/20240613070149/https://riddler.io/about (checked 2026-10-15)
 - `whois riddler.io` (checked 2026-10-15)
 - https://raw.githubusercontent.com/monperrus/crawler-user-agents/master/crawler-user-agents.json (checked 2026-10-15)
