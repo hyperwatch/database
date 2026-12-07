@@ -171,7 +171,7 @@ for adding or updating robots.
 | [Sogou web spider](robots/sogou-web-spider.md) | Sogou | search-engine | none | Sogou |
 | [SpiderFoot](robots/spiderfoot.md) | Intel 471 (SpiderFoot HX); the open-source version is run by its users | security | none | SpiderFoot |
 | [SplitSignalBot](robots/splitsignalbot.md) | Semrush | seo | none | Semrush |
-| [Stretchoid](robots/stretchoid.md) | Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com) | research | none | Stretchoid |
+| [Stretchoid](robots/stretchoid.md) | Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com) | security | none | Stretchoid |
 | [Stripe](robots/stripe.md) | Stripe | webhook | ip-list | Stripe |
 | [Stripebot](robots/stripebot.md) | Stripe | other | reverse-dns | Stripe |
 | [SubstackContentFetch](robots/substackcontentfetch.md) | Substack | unknown | web-bot-auth | Substack |
