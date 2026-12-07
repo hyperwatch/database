@@ -1,6 +1,6 @@
 # Hyperwatch identities
 
-Every identity set by Hyperwatch main at bb94414 (5.7.0, and Meta Agent and the internet scanners, merged after it) (`src/modules/identity.js`), checked 2026-11-20: the agent
+Every identity set by Hyperwatch main at bb94414 (5.7.0, and Meta Agent and the internet scanners, merged after it) (`src/modules/identity.js`), checked 2026-11-20, plus Brave, Microsoft Teams, Telegram and Slack-ImgProxy from [pull request 808](https://github.com/hyperwatch/hyperwatch/pull/808) (merged, not released), checked 2026-12-07: the agent
 families leading to it, what is checked, and the robot files it covers. The terms in "Check" are
 defined in [`AGENTS.md`](AGENTS.md#hyperwatch-section). Hostnames are patterns (`*` stands for part
 of one label) or suffixes (starting with a dot). Rules apply in this order: "signed only" first (a
@@ -37,6 +37,7 @@ signature" needs the `webbotauth` module (off by default).
 | Bing | `BingBot`, `BingPreview`; hostname only `msnbot-*.search.msn.com` (forward-confirmed) | forward-confirmed hostname `msnbot-*.search.msn.com` or published list | [bingbot](robots/bingbot.md) | 2026-11 |
 | Bluechip Backlinks | `BluechipBacklinks` | unconfirmed hostname `.bluechipbacklinks.com` | [BluechipBacklinks](robots/bluechipbacklinks.md) | - |
 | BnF.fr | `bnf.fr bot` | forward-confirmed hostname `robot*-depot-legal-web.bnf.fr` | [bnf.fr_bot](robots/bnf.fr_bot.md) | 2026-11 |
+| Brave | `Bravebot` (PR 808, merged, not released) | forward-confirmed hostname `.searchbot.brave.app` | [Bravebot](robots/bravebot.md) | - |
 | British Library | `bl.uk ldfc bot`, `bl.uk lddc bot` | unconfirmed hostname `.bl.uk` | [bl.uk_lddc_bot](robots/bl.uk_lddc_bot.md) | 2026-11 |
 | Bytespider | `Bytespider` | unconfirmed hostname `.crawl.bytedance.com` or cloud hostname `.ap-southeast-1.compute.amazonaws.com` | [Bytespider](robots/bytespider.md) | 2026-11 |
 | Censys | `CensysInspect`; hostname only `*.*.*.*.censys-scanner.com` (forward-confirmed) | published list (`censys-ips.json`, copied by hand) or forward-confirmed hostname `*.*.*.*.censys-scanner.com` | [CensysInspect](robots/censysinspect.md) | - |
@@ -93,6 +94,7 @@ signature" needs the `webbotauth` module (off by default).
 | MegaIndex.ru | `MegaIndex.ru` | cloud hostname `.clients.your-server.de` | [MegaIndex.ru](robots/megaindex.ru.md) | - |
 | Meta | `meta-externalagent`, `meta-webindexer`, `Hyperlink` | published list (`meta-ips.json`) | [meta-externalagent](robots/meta-externalagent.md), [meta-webindexer](robots/meta-webindexer.md), [Hyperlink](robots/hyperlink.md) | 2026-11 |
 | Meta Agent | signed only `https://www.meta.com` (main, after 5.7.0) | any user agent: verified signature `https://www.meta.com` | [meta-webindexer](robots/meta-webindexer.md) (signed requests) | - |
+| Microsoft Teams | `SkypeUriPreview` (PR 808, merged, not released) | published list (`microsoft-teams-ips.json`) | [SkypeUriPreview](robots/skypeuripreview.md) | - |
 | Mojeek | `MojeekBot` | forward-confirmed hostname `crawl-*.mojeek.com` or published list | [MojeekBot](robots/mojeekbot.md) | 2026-11 |
 | Monitor Backlinks | `MBCrawler` | cloud hostname `.compute-1.amazonaws.com` | [MBCrawler](robots/mbcrawler.md) | - |
 | Moz | `DotBot` | inline range `216.244.64.0/19` | [DotBot](robots/dotbot.md) | 2026-11 |
@@ -126,7 +128,7 @@ signature" needs the `webbotauth` module (off by default).
 | Shields.io | `Shields.io` | cloud hostname `.compute-1.amazonaws.com` | [Shields.io](robots/shields.io.md) | - |
 | Shodan | hostname only `*.census.shodan.io` (forward-confirmed) | forward-confirmed hostname `*.census.shodan.io` | [Shodan](robots/shodan.md) | - |
 | Sirportly | `Sirportly t.co expander` | unconfirmed hostname `.labs.k.io` | [Sirportly](robots/sirportly.md) | - |
-| Slack | `Slackbot-LinkExpanding` | cloud hostname `.compute-1.amazonaws.com` | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md) | 2026-11 |
+| Slack | `Slackbot-LinkExpanding`, `Slack-ImgProxy` (PR 808, merged, not released) | cloud hostname `.compute-1.amazonaws.com` (`Slackbot-LinkExpanding`), `.compute.amazonaws.com` or `.compute-1.amazonaws.com` (`Slack-ImgProxy`) | [Slackbot-LinkExpanding](robots/slackbot-linkexpanding.md), [Slack-ImgProxy](robots/slack-imgproxy.md) | 2026-11 |
 | SleepBot | `SleepBot` | cloud hostname `.googleusercontent.com` | [SleepBot](robots/sleepbot.md) | - |
 | Sofya | `SofyaBot` | forward-confirmed hostname `crawl-*.sofya.co` or published list | [SofyaBot](robots/sofyabot.md) | 2026-11 |
 | Sogou | `Sogou web spider`, `Sogou Pic Spider`; hostname only `sogouspider-*.crawl.sogou.com` (forward-confirmed) | forward-confirmed hostname `sogouspider-*.crawl.sogou.com` | [Sogou web spider](robots/sogou-web-spider.md) | 2026-11 |
@@ -134,6 +136,7 @@ signature" needs the `webbotauth` module (off by default).
 | Stretchoid | hostname only `azpd*.stretchoid.com` (forward-confirmed) | forward-confirmed hostname `azpd*.stretchoid.com` | [Stretchoid](robots/stretchoid.md) | - |
 | Stripe | `Stripe`, `Stripebot`; hostname only `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` (forward-confirmed) | forward-confirmed hostname `crawl.stripe.com`, `*.crawl.stripe.com`, `ip-*.stripe.com` | [Stripe](robots/stripe.md) (webhooks), [Stripebot](robots/stripebot.md) | 2026-11 |
 | Substack | signed only `https://substack.com` | any user agent: verified signature `https://substack.com` | [SubstackContentFetch](robots/substackcontentfetch.md) | 2026-11 |
+| Telegram | `TelegramBot` (PR 808, merged, not released) | forward-confirmed hostname `*.ptr.telegram.org` | [TelegramBot](robots/telegrambot.md) | - |
 | threadsearch | signed only `https://threadsearch.app` | any user agent: verified signature `https://threadsearch.app` | [threadsearch](robots/threadsearch.md) | - |
 | TikTok | `TikTokSpider` | unconfirmed hostname `.crawl.bytedance.com` or cloud hostname `.ap-southeast-1.compute.amazonaws.com` | [TikTokSpider](robots/tiktokspider.md) | 2026-11 |
 | Truvon | signed only `https://truvon.ai` | any user agent: verified signature `https://truvon.ai` | [TruvonBot](robots/truvonbot.md) | - |
