@@ -45,15 +45,15 @@ Andi-SearchBot/1.0 (+https://andiai.com/bot)
 
 ## Observed HTTP headers
 
-Based on 47 requests with the short Andi-SearchBot user agent, seen on 2026-12-10. Hyperwatch
+Based on dozens of requests with the short Andi-SearchBot user agent, seen on 2026-12-10. Hyperwatch
 does not verify this robot, so other clients using its name may be included. `accept-encoding` is
 left out: the CDN normalizes it.
 
 | Header | Values (share of requests) |
 |---|---|
-| `accept` | `*/*` (46 of 47), `text/markdown` (1) |
-| `accept-language` | `*` (47 of 47) |
-| `sec-fetch-mode` | `cors` (47 of 47) |
+| `accept` | `*/*` (98%), `text/markdown` (2%) |
+| `accept-language` | `*` (100%) |
+| `sec-fetch-mode` | `cors` (100%) |
 
 Andi documents that this robot sends a `From: hello+publishers@andiai.com` header on page fetches.
 It was not seen on these requests.

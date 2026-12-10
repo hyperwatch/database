@@ -43,8 +43,9 @@ example, a Wikipedia summary fetched for a person). Andi also says Andi-User sen
 
 ## Observed HTTP headers
 
-Based on one request seen on 2026-12-10, with the long Andi-User user agent. Hyperwatch does not
-verify this robot, so it may not be Andi's. `accept-encoding` is left out: the CDN normalizes it.
+Based on fewer than 10 requests seen on 2026-12-10, with the long Andi-User user agent. Hyperwatch
+does not verify this robot, so they may not be Andi's. `accept-encoding` is left out: the CDN
+normalizes it.
 
 | Header | Value |
 |---|---|
