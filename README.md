@@ -29,6 +29,9 @@ for adding or updating robots.
 | [AmberAI-SourceReader](robots/amberai-sourcereader.md) | Unknown | unknown | none | - |
 | [Amzn-SearchBot](robots/amzn-searchbot.md) | Amazon | ai-search | ip-list | Amazon SearchBot |
 | [Amzn-User](robots/amzn-user.md) | Amazon | ai-assistant | ip-list | Amazon User |
+| [Andi-SearchBot](robots/andi-searchbot.md) | Andi | search-engine | none | - |
+| [Andi-User](robots/andi-user.md) | Andi | user-triggered | none | - |
+| [AndiFeedBot](robots/andifeedbot.md) | Andi | search-engine | none | - |
 | [AntiCloneBot](robots/anticlonebot.md) | AntiClone | security | web-bot-auth | AntiClone |
 | [Applebot](robots/applebot.md) | Apple | search-engine | both | Applebot |
 | [Aranet-SearchBot](robots/aranet-searchbot.md) | Unknown | unknown | none | Aranet |
@@ -80,6 +83,7 @@ for adding or updating robots.
 | [facebookexternalhit](robots/facebookexternalhit.md) | Meta | social-preview | ip-list | Facebook |
 | [FlipboardProxy](robots/flipboardproxy.md) | Flipboard | social-preview | none | Flipboard |
 | [ForestEngine](robots/forestengine.md) | F.O.R.E.S.T. L.L.C (Forest) | security | ip-list | Forest |
+| [FreeSerpAIBot](robots/freeserpaibot.md) | FreeSerp | search-engine | none | - |
 | [fyndbot](robots/fyndbot.md) | Fynd | search-engine | none | - |
 | [GenomeCrawlerd](robots/genomecrawlerd.md) | Nokia (Deepfield) | security | ip-list | Deepfield |
 | [github-camo](robots/github-camo.md) | GitHub | user-triggered | none | GitHub Camo |
@@ -172,6 +176,7 @@ for adding or updating robots.
 | [SleepBot](robots/sleepbot.md) | Unknown | unknown | none | SleepBot |
 | [SofyaBot](robots/sofyabot.md) | Sofya | ai-search | both | Sofya |
 | [Sogou web spider](robots/sogou-web-spider.md) | Sogou | search-engine | none | Sogou |
+| [Sokjan Crawler](robots/sokjan-crawler.md) | Nicodemus Project | research | none | - |
 | [SpiderFoot](robots/spiderfoot.md) | Intel 471 (SpiderFoot HX); the open-source version is run by its users | security | none | SpiderFoot |
 | [SplitSignalBot](robots/splitsignalbot.md) | Semrush | seo | none | Semrush |
 | [Stretchoid](robots/stretchoid.md) | Microsoft Corporation (by the domain's whois record; not stated on stretchoid.com) | security | none | Stretchoid |
